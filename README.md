@@ -1,16 +1,42 @@
-# sharia_app
+# 📚 منصة طالب الشريعة | Sharia Learning App
 
-A new Flutter project.
+تطبيق Flutter تعليمي يهدف إلى خدمة طلاب العلم الشرعي، وخاصة طلبة *جامعة بيروت الإسلامية*، عبر توفير دروس مبسّطة ومنظمة في مواد الشريعة:  
+علوم الحديث، الفقه، السيرة، العقيدة، اللغة العربية، وغيرها.
 
-## Getting Started
+التطبيق في نسخته الأولى يحتوي على:
 
-This project is a starting point for a Flutter application.
+- ✔ السنة الأولى  
+- ✔ الفصل الأول  
+- ✔ مادة **علوم الحديث (واحدة علي)**  
+- ✔ وحدة كاملة: **الحديث الصحيح**  
+- ✔ خمسة دروس مشروحة بشكل مبسّط  
+- ✔ دعم كامل للغة العربية وواجهة RTL  
+- ✔ تصميم مناسب للويب والموبايل  
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- واجهة عربية 100%
+- دعم القراءة من اليمين لليسار RTL
+- عرض وحدات ودروس منظمة
+- محتوى علمي مبسّط ومقتبس من الكتب المعتمدة
+- إمكانية تطوير التطبيق ليشمل:
+  - اختبارات قصيرة (Quiz)
+  - تتبع تقدم الطالب
+  - إضافة صوتيات ومرئيات
+  - إضافة كل سنوات المنهج الشرعي
+
+---
+
+## 🛠️ Tech Stack
+
+- **Flutter** (Web, Android, iOS)
+- **Dart**
+- Material Design 3
+- Git + GitHub
+
+---
+
+## 📂 Folder Structure
+
